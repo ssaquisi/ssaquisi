@@ -35,7 +35,7 @@
 
 <h3 align="center">FEATURED PROJECTS</h3>
 
-| [Yorus Shop EC](https://yorus-shop-ec.pages.dev/) | [DecoYDetalles EC](https://decoydetalles-ec.pages.dev/) | [SomosKolibri](https://app.somoskolibri.com/) |
+| [Yorus Shop EC](https://yorus-shop.com/) | [DecoYDetalles EC](https://decoydetalles-ec.pages.dev/) | [SomosKolibri](https://app.somoskolibri.com/) |
 |-----------------------------------------------|-----------------------------------------------|-----------------------------------------------|
 | A web catalog for manga, manhwa, novels, and more. It features a custom shopping cart that compiles selected items and forwards the order list directly via Instagram message. Includes an administrative panel for seamless product management. | An e-commerce catalog tailored for high-end decorative accessories (cushions, table runners, and exclusive linens). It features the same intuitive cart-to-WhatsApp checkout system to streamline customer orders. | A web app featuring user authentication. Users complete a life coaching form that processes their responses to generate a custom PDF. It includes a dashboard to view report history, download PDFs, or email them to the registered account. |
 | <img src="https://skillicons.dev/icons?i=html,css,js,supabase" alt="Tech Stack" /> | <img src="https://skillicons.dev/icons?i=html,css,js,supabase" alt="Tech Stack" /> | <img src="https://skillicons.dev/icons?i=html,css,js,supabase" alt="Tech Stack" /> |
